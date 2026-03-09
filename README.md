@@ -21,3 +21,10 @@ Data Preprocessing: Handled missing values, performed feature scaling, and execu
 Model Training: Fitted a Linear Regression model to the training data.
 
 Prediction: Generated predictions on the unseen test set to evaluate real-world performance.
+
+
+# Author 
+
+ Abhishek kumar singh 
+ https://www.linkedin.com/Abhishek-singhtech
+ https://github.com/Abhishek0077-cs
